@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #d7996a;
+}
+/* 
+ .masks{
+    display: flex;
+    padding: 0;
+    height: 65%;
+}
+.masks img{
+    height: 600px;
+    padding: 0;
+    margin: auto 0;
+    border: none;
+    gap: 0;
+}  */
+
+nav{
+    height: 50px;
+    width: 100%;
+    background-color:#fa709a ;
+    align-content: center;
+    justify-content: space-between;
+    display: flex;
+    background-color: fa709a;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+    text-decoration: none;
+    list-style: none;
+}
+
+nav img{
+    height: 30px;
+    width: 85px;
+    border-radius: 25px;
+    margin-left: 30px;
+}
+
+nav ul li{
+    align-self: center;
+    list-style: none;
+    padding-left: 30px;
+    color: black;
+}
+
+nav ul li a {
+    text-decoration: none;
+}
+
+.glow{
+    display: block;
+    gap: 50px;
+    margin-left: 120px;
+}
+
+.glow button{
+    padding: 13px 25px;
+    border: solid 2.5px rgb(255, 255, 255);
+    height: 30px;
+    box-shadow: none;
+    align-content: center;
+    background-color: transparent;
+
+}
+
+.glow button a{
+    text-decoration: none;
+    color: white;
+   
+}
+
+.contact button{
+    border: none;
+    box-shadow: none;
+}
+
+.contact button a{
+    text-decoration: none;
+}
+
+.gallery button{
+     padding: 13px 25px;
+    border: solid 1.7px black;
+    height: 30px;
+    border-radius: 15px;
+    box-shadow: none;
+    align-items: center;
+}
+
+.gallery button a{
+    text-decoration: none;
+}
+
+footer button{
+    padding: 9px;
+    background-color: white;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer button a{
+    text-decoration: none;
+}
+
+.home{
+    background: linear-gradient(to right, #fa709a, #d7996a);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    margin: auto;
+    justify-content: space-between;
+    color: white;
+}
+
+.home video{
+    width: 100vh;
+    height: 600px;
+}
+
+.benefits{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: purple;
+    color: white;
+    width: 100%;
+    gap: 3rem;
+    height: 2rem;
+}
+
+/* .benefits p{
+    border: 3px white solid;
+    box-shadow: none;
+} */
+
+.questions{
+    border: 1px solid black;
+    padding: 10px;
+    margin: 12px;
+    box-shadow: 2px 2px 3px 3px rgb(212, 212, 212);  
+    border-radius: 23px;
+}
+
+
+.revi{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.pink{
+    display: block;
+    width: 50%;
+    background-color: #FFFACD;
+}
+
+.quiz{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    align-items: center;
+}
+
+footer{
+    height: 170px;
+    width: 100%;
+    background-color: #fa709a;
+    align-content: center;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+footer ul{
+    padding-top: 40px;
+    display: block;
+    align-items: center;
+    padding-right: 30px;
+    text-decoration: none;
+    list-style: none;
+}
+
+footer img{
+    height: 50px;
+    width: 85px;
+    border-radius: 25px;
+    margin-left: 30px;
+}
+
+footer ul li{
+    align-self: center;
+    list-style: none;
+    padding-left: 30px;
+    color: black;
+}
+
+footer ul li a {
+    text-decoration: none;
+}
+
+footer button{
+    padding: 13px 25px;
+    border: solid 2.5px rgb(255, 255, 255);
+    height: 30px;
+    box-shadow: none;
+    align-content: center;
+    background-color: transparent;
+}
+
+footer button a{
+    text-decoration: none;
+    color: #FFFACD;
+}
