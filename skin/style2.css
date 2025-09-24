@@ -150,3 +150,58 @@ footer button a{
     justify-content: space-between;
     align-items: center;
 }
+
+.abo h2{
+    text-align: center;
+}
+
+.abo{
+    background-image: url(/skin/wall.png);
+}
+
+.price {
+  font-weight: bold;
+  color: #b85c38;
+  margin: 10px 0;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.product-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.product-card ul li {
+  margin: 5px 0;
+}
+
+.washmasks img{
+    width: 260px;
+    height: 300px;
+}
+
+.washmasks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

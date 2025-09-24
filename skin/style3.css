@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Tinos", serif;
+}
+.abo h2{
+color: white;
+}
+
+.hut{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+nav{
+    height: 50px;
+    width: 100%;
+    background-color: #fa709a;
+    align-content: center;
+    justify-content: space-between;
+    display: flex;
+    background-color: fa709a;
+    align-items: center;
+    margin-bottom: 70px;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+    text-decoration: none;
+    list-style: none;
+}
+
+nav img{
+    height: 30px;
+    width: 85px;
+    border-radius: 25px;
+    margin-left: 30px;
+}
+
+nav ul li{
+    align-self: center;
+    list-style: none;
+    padding-left: 30px;
+    color: black;
+}
+
+nav ul li a {
+    text-decoration: none;
+}
+
+.card-header{
+    border: 1px solid black;
+    padding: 10px;
+    margin: 12px;
+    box-shadow: 2px 2px 3px 3px rgb(212, 212, 212);  
+    border-radius: 40px;
+}
+
+
+footer button{
+    padding: 9px;
+    background-color: white;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer button a{
+    text-decoration: none;
+}
+
+footer{
+    height: 170px;
+    width: 100%;
+    background-color: #fa709a;
+    align-content: center;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+footer ul{
+    padding-top: 40px;
+    display: block;
+    align-items: center;
+    padding-right: 30px;
+    text-decoration: none;
+    list-style: none;
+}
+
+footer img{
+    height: 50px;
+    width: 85px;
+    border-radius: 25px;
+    margin-left: 30px;
+}
+
+footer ul li{
+    align-self: center;
+    list-style: none;
+    padding-left: 30px;
+    color: black;
+}
+
+footer ul li a {
+    text-decoration: none;
+}
+
+footer button{
+    padding: 13px 25px;
+    border: solid 2.5px rgb(255, 255, 255);
+    height: 30px;
+    box-shadow: none;
+    align-content: center;
+    background-color: transparent;
+}
+
+footer button a{
+    text-decoration: none;
+    color: #FFFACD;
+}
+
+.updates {
+    margin-right: 50px;
+}
+
+.hut img{
+    width: 260px;
+    height: 300px;
+}
+
+.MakeupSwatches img{
+    width: 260px;
+    height: 300px;
+}
+
+.MakeupSwatches{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.abo h2{
+    text-align: center;
+}
+
+.abo{
+    background-image: url(/skin/wall.png);
+}
+
+.price {
+  font-weight: bold;
+  color: #b85c38;
+  margin: 10px 0;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.product-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.product-card ul li {
+  margin: 5px 0;
+}
+
+.washmasks img{
+    width: 260px;
+    height: 300px;
+}
+
+.washmasks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.abo{
+    background-image: url(group.jpg);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 90vh;
+    background-size: cover;
+    align-items: center;
+}
+
+.seki p{
+    margin: auto 50px;
+}
